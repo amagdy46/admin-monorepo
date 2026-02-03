@@ -1,0 +1,5 @@
+export { createLoyaltyModuleRoutes } from './routes'
+export { useTiers } from './api/tiers'
+export type { Tier } from './api/tiers'
+export { tiersSearchSchema } from './schemas/search-params'
+export type { TiersSearchParams } from './schemas/search-params'
