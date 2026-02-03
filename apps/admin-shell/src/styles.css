@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+@source "../../../packages/ui/src";
+@source "../../../packages/loyalty-module/src";
+
 :root {
   --color-primary: #3b82f6;
   --color-primary-hover: #2563eb;
@@ -22,6 +25,3 @@ body {
   color: rgb(17 24 39);
   font-family: ui-sans-serif, system-ui, sans-serif;
 }
-
-/* TEST MARKER - BUILD CHECK */
-.test-marker { color: red; }
